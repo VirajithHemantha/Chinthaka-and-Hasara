@@ -62,7 +62,7 @@ export const CoupleDetails: React.FC = () => {
             <span className="text-brand-plum uppercase tracking-[0.4em] text-[10px] font-bold mb-3 block">The Groom</span>
             <h3 className="text-5xl sm:text-6xl font-names text-stone-800 mb-3 drop-shadow-sm">Chinthaka</h3>
             <p className="text-stone-500/90 font-serif italic text-base sm:text-lg mb-1">Beloved Son of Mr. & Mrs. Somarathna</p>
-            <p className="text-stone-400 font-sans text-[10px] uppercase tracking-wider">(J.R. Somarathna & S.M. Herath Manike)</p>
+            <p className="text-stone-400 font-sans text-[10px] uppercase tracking-wider">(J.R. Somarathna (late) & S.M. Herath Manike)</p>
           </div>
         </motion.div>
 
